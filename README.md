@@ -47,7 +47,9 @@ click the continue button in the error window.
 ####################################################################################NOTE###################################################################################
 
 Donate to the project:
-USDT(TRC20): TWEmMHfc5DbQuDru8oaXNoXxTNkqYJbsYv
+USDT(ERC20): 0x8B3932c267cE58a1d9726cbbFBF7122e62D25Caf
+BTC(BEP20): 0x8B3932c267cE58a1d9726cbbFBF7122e62D25Caf
+SOL(SOL): AfGRgLwPucFAv3RXisHh5QPbxtXeX4LLWnQji3gqu1Sw
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Developed by Celsius - 2025 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
